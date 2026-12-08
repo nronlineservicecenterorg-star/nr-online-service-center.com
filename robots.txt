@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nr-online-service-center.netlify.app/sitemap.xml
